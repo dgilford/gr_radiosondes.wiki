@@ -1,1 +1,1 @@
-This wiki highlights any key information as it relates to the project or resulting database. If you have any questions, please email daniel.gilford@rutgers.edu.
+This wiki highlights any key information as it relates to the project or resulting database.
